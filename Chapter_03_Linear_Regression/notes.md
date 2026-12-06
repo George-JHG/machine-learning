@@ -25,7 +25,8 @@
   * An **Agent** navigates an **Environment** and learns optimal actions through a system of **Rewards** and **Penalties** (e.g., self-driving cars, playing Go).
 * **Meta Interview Relevance (Unsupervised Learning Behind the Scenes)**:
   * **Vector Retrieval (ANN / Faiss)**: Core indexing structures like IVF-PQ rely on **K-means clustering** to partition vector spaces for millisecond-level retrieval across billions of items.
-  * **Representation Pre-training & Cold Start**: Unlabeled user behavior sequences (Item2Vec / Contrastive Learning) generate dense embeddings; clustering groups new users into demographic buckets for cold-start priors.
+  * **Representation Pre-training & Cold Start**: Unlabeled user behavior sequences (Item2Vec / Contrastive Learning) generate dense embeddings; clustering groups new users into demographic buckets for cold-start 
+  priors.
 
 ---
 
